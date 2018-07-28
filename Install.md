@@ -4,7 +4,7 @@ This was tested on **Ubuntu 16.04**, python 3.5 and a python virtualenv.
 
 It installs Django, all spaCy.io models used in this application, and deploys it through uwsgi and nginx. 
 
-A virtualenv is not necessary, though very helpful. We assume installation directory is **/opt/demo-app**. If you plan to install on a different directory, make sure you change reference on all files mentioned here. 
+A virtualenv is not necessary, though very helpful. We assume installation directory is **/opt/demo-app**. If you plan to install on a different directory, make sure you change references to all files mentioned here. 
 
 So let's create the directory we'll work and clone this repository as **/opt/demo-app/demo**
 
