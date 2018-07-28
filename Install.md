@@ -35,7 +35,7 @@ Next install all spaCy models we'll use
 
 ```
 root@server /opt/demo-app/demo # python3 -m spacy download en
-root@server /opt/demo-app/demo # python3 -m spacy download el
+root@server /opt/demo-app/demo # python3 -m spacy download el # as of 28 July 2018 this is not possible
 root@server /opt/demo-app/demo # python3 -m spacy download de
 root@server /opt/demo-app/demo # python3 -m spacy download es
 root@server /opt/demo-app/demo # python3 -m spacy download pt
