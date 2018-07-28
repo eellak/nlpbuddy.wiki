@@ -44,7 +44,7 @@ root@server /opt/demo-app/demo # python3 -m spacy download it
 root@server /opt/demo-app/demo # python3 -m spacy download nl
 ```
 
-Edit file _deploy/text-analysis-domain_ and set a proper **ServerName** to point on your URL
+Edit file _deploy/text-analysis-domain_ and set a proper **server_name** to point on your URL
 
 Copy this nginx domain file and enable it
 ```
