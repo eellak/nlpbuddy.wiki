@@ -129,3 +129,7 @@ root@server /opt/demo-app/demo # systemctl start uwsgi
 ```
 
 Now if you visit http://URL you should be able to see the application ;)
+
+
+## fastText classifier
+To make use of the classifier and predict category for a text provided, fastText needs to be installed and one or more language models need to be present. Getting fastText installed is easy, just follow instructions on https://fasttext.cc . Set the correct path as **fasttext_path** on file **nlp/utils.py** and also where are the models as **MODEL_MAPPING**. We've trained a Greek model and plan to release it soon. This is trained on 20.000 labeled text, with 9 labels - Αθλητισμός, Ελλάδα, Επιστήμη, Κόσμος, Οικονομία, Περιβάλλον, Πολιτική, Τέχνες, Υγεία
