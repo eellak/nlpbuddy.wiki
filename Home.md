@@ -4,4 +4,4 @@ This project has the following pages:
 
 * [Installation](https://github.com/eellak/text-analysis/wiki/Install)
 * [Category-prediction](https://github.com/eellak/text-analysis/wiki/Category-prediction)
-* [API Usage](https://github.com/eellak/text-analysis/wiki/API-usage](https://github.com/eellak/text-analysis/wiki/API-usage]
+* [API Usage](https://github.com/eellak/text-analysis/wiki/API-usage](https://github.com/eellak/text-analysis/wiki/API-usage)
