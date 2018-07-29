@@ -25,9 +25,9 @@ root@server /opt/demo-app/demo # apt-get install -y g++
 Time to install python packages and dependencies
 
 ```
-root@server /opt/demo-app/demo # pip install setuptools
-root@server /opt/demo-app/demo # pip install --upgrade pip
-root@server /opt/demo-app/demo # pip install -r requirements.txt 
+root@server /opt/demo-app/demo # pip3 install setuptools
+root@server /opt/demo-app/demo # pip3 install --upgrade pip
+root@server /opt/demo-app/demo # pip3 install -r requirements.txt 
 ```
 
 Next install all spaCy models we'll use
