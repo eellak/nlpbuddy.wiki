@@ -59,7 +59,7 @@ and instead add
 ```
 STATICFILES_DIRS = [os.path.join(BASE_DIR,  'static')]
 ```
-Edit file **nlp/urls.py** and make it:
+Edit file **demo/urls.py** and make it:
 
 ```
 from django.conf.urls import url, include
