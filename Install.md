@@ -59,6 +59,13 @@ and instead add
 ```
 STATICFILES_DIRS = [os.path.join(BASE_DIR,  'static')]
 ```
+Also, at the end of the file, add DEBUG=True
+
+```
+DEBUG = True
+```
+otherwise Django won't let you load static files
+
 Edit file **demo/urls.py** and make it:
 
 ```
