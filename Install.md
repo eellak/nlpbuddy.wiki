@@ -16,10 +16,10 @@ root@server /opt/demo-app # cd demo
 root@server /opt/demo-app/demo # 
 ```
 
-Then install a few dependencies
+Then install a few system dependencies
 
 ```
-root@server /opt/demo-app/demo # apt-get install -y g++
+root@server /opt/demo-app/demo # apt-get install -y g++ build-essential autoconf libtool pkg-config python3-dev
 ```
 
 Time to install python packages and dependencies
