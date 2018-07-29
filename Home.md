@@ -2,5 +2,6 @@ Welcome to the text-analysis wiki!
 
 This project has the following pages: 
 
-* [Installation page](https://github.com/eellak/text-analysis/wiki/Install)
-* [Category-prediction page](https://github.com/eellak/text-analysis/wiki/Category-prediction)
+* [Installation](https://github.com/eellak/text-analysis/wiki/Install)
+* [Category-prediction](https://github.com/eellak/text-analysis/wiki/Category-prediction)
+* [API Usage](https://github.com/eellak/text-analysis/wiki/API-usage](https://github.com/eellak/text-analysis/wiki/API-usage]
