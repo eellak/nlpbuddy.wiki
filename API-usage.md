@@ -26,7 +26,7 @@ Indonesia earthquake: 14 dead on tourist island of Lombok.
 A powerful earthquake has struck a popular tourist destination in Indonesia, killing at least 14 people."
 """
 
-res = requests.post(url, data={'text': text})
+res = requests.post(url, json={'text': text})
 
 res.json()
 Out[13]: 
