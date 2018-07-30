@@ -7,7 +7,8 @@ This URL is http://URL/api/analyze
 Example:
 
 ```
-user@user~$ curl -XPOST --data "Indonesia earthquake: 14 dead on tourist island of Lombok.A powerful earthquake has struck a popular tourist destination in Indonesia, killing at least 14 people." https://nlp.wordgames.gr/api/analyze
+user@user~$ curl -H "Content-Type: application/json" -XPOST --data '{"text": "Indonesia earthquake: 14 dead on tourist island of Lombok.A powerful earthquake has struck a popular tourist destination in Indonesia, killing at least 14 people."}' https://nlp.wordgames.gr:8000/api/analyze
+
 ```
 
 Response
